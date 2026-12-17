@@ -2,6 +2,8 @@
 
 ### Pharmacy Management System
 
+![Pharmacy Management System Interface](./pharmacy.jpeg)
+
 ## About the Project
 
 PHARMACY is a desktop application developed to simplify and organize daily pharmacy operations. The project provides a graphical interface that helps manage medicine records, monitor inventory, track expiration dates, and maintain medicine reference information.
@@ -27,12 +29,13 @@ I developed this project using Python, focusing on building a practical pharmacy
 
 ## Project Files
 
-| File / Folder | Description                               |
-| ------------- | ----------------------------------------- |
-| `med.py`      | Main application and database operations. |
-| `pharmacy.db` | Local SQLite database.                    |
-| `image/`      | Images and application interface assets.  |
-| `README.md`   | Project documentation.                    |
+| File / Folder   | Description                               |
+| --------------- | ----------------------------------------- |
+| `med.py`        | Main application and database operations. |
+| `pharmacy.db`   | Local SQLite database.                    |
+| `pharmacy.jpeg` | Application interface preview image.      |
+| `image/`        | Images and application interface assets.  |
+| `README.md`     | Project documentation.                    |
 
 ## Application Details
 
@@ -45,33 +48,4 @@ The database is initialized automatically when the application starts for the fi
 **1. Clone the repository**
 
 ```bash
-git clone <repository-url>
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd Pharmacy_management-system-master
-```
-
-**3. Install the required library**
-
-```bash
-pip install Pillow
-```
-
-**4. Run the application**
-
-```bash
-python med.py
-```
-
-## Developer
-
-**Ebrahem El-Sayed shaban**
-
-Developed as a Python desktop application project.
-
----
-
-_EBRAHEM PHARMACY – Organizing pharmacy operations through software._
+git clone [https://github.com/IbrahimElsayedShaaban/Pharmacy_management-system-master.git](https://github.com/IbrahimElsayedShaaban/Pharmacy_management-system-master.git)
